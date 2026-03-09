@@ -128,6 +128,20 @@
               <span class="text-[#DBCBBF]/60 text-xs tracking-wide">Agropecuaria Brito</span>
             </div>
           </a>
+          <button
+            (click)="openAbout()"
+            class="sidebar-btn flex items-center gap-4 p-4 rounded-2xl bg-[#1A1A1A] border border-white/5 hover:border-[#D9A05B]/50 transition-all group opacity-0 w-full text-left"
+          >
+            <div
+              class="w-10 h-10 shrink-0 rounded-full bg-[#1A1A1A] border border-white/10 flex items-center justify-center text-[#DBCBBF] group-hover:text-[#D9A05B] group-hover:border-[#D9A05B] group-hover:scale-110 transition-all"
+            >
+              <i class="fa-solid fa-book-open text-lg"></i>
+            </div>
+            <div class="flex flex-col">
+              <span class="text-[#F8F6F2] text-sm font-bold">Nuestra Historia</span>
+              <span class="text-[#DBCBBF]/60 text-xs tracking-wide">About Brito Coffee</span>
+            </div>
+          </button>
         </div>
 
         <div class="mt-auto mb-10 text-center">
@@ -527,6 +541,54 @@
       >
         close
       </button>
+    </div>
+  </div>
+}
+@if (isAboutOpen()) {
+  <div #aboutModal class="fixed inset-0 z-[200] flex flex-col bg-[#0A0A0A] overflow-hidden opacity-0 scale-95 translate-y-4">
+    
+    <button (click)="closeAbout()" class="absolute top-6 right-6 w-11 h-11 rounded-full bg-[#0A0A0A]/60 backdrop-blur-md text-[#D8C3A5] flex items-center justify-center z-10 border border-white/10 hover:bg-[#1A1A1A] transition-colors shadow-lg active:scale-90">
+      ✕
+    </button>
+
+    <div class="flex-1 overflow-y-auto px-6 pt-16 pb-20 hide-scrollbar relative">
+       
+       <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-64 bg-[#6F8B6D]/5 blur-[100px] pointer-events-none"></div>
+
+       <div class="about-stagger opacity-0 translate-y-4 flex flex-col items-center mb-12 mt-4 relative z-10">
+         <img src="images/logoBrito.png" alt="Brito Coffee Logo" class="h-20 object-contain mb-6 drop-shadow-lg" />
+         
+         <h2 class="text-[#F8F6F2] text-2xl md:text-3xl font-black uppercase tracking-[0.2em] text-center">Nuestra Historia</h2>
+         <p class="text-[#D9A05B] text-xs font-bold tracking-[0.25em] mt-3">EST. 1949</p>
+         <p class="text-[#DBCBBF]/40 text-[10px] uppercase tracking-widest mt-1 text-center max-w-[200px]">Santa Cruz Naranjo, Santa Rosa, Guatemala</p>
+       </div>
+
+       <div class="max-w-xl mx-auto space-y-6 text-[#DBCBBF]/80 text-sm md:text-base leading-relaxed font-medium relative z-10">
+          
+          <p class="about-stagger opacity-0 translate-y-4">
+            En el año 1783, Su Majestad el Rey de España Don Carlos III extiende Cédula Real otorgando una Encomienda a un señor de apellido Brito, procedente del Virreinato de la Nueva Granada. Esto habría de convertirse en Finca Brito. Alrededor de 1920, es adquirida por la Familia Capuano.
+          </p>
+          
+          <p class="about-stagger opacity-0 translate-y-4">
+            En 1949, se descubre en Finca Brito la variedad de café denominada Pache Común o Britus Guatemalensis; la primera variedad netamente Guatemalteca. Es una mutación natural de Typica, y se caracteriza por un porte bajo, bandolas bien ramificadas, carga abundante, y alta vulnerabilidad a la roya y otras enfermedades.
+          </p>
+          
+          <p class="about-stagger opacity-0 translate-y-4">
+            En 1976, pasa la Finca a la segunda generación de la Familia Capuano, en la persona de Francisco Capuano. Bajo su gestión, se realizan amplias mejoras en la infraestructura de la Finca. Se amplía y moderniza la actual Casa Patronal y Jardines, se construyen todos los caminos interiores actuales, así como el proyecto de almacenamiento de aguas y pozos propios.
+          </p>
+          
+          <p class="about-stagger opacity-0 translate-y-4">
+            En 2013, comienza a trabajarse en el desarrollo de variedades resistentes a la roya, así como variedades de especialidad. En 2016, en el punto álgido de la crisis de la roya, Finca Brito pasa oficialmente a manos de la tercera generación de la familia Capuano, en la persona de Vera Capuano, quien finalmente en 2023 perfecciona su proyecto de variedades de café e inaugura Brito Coffee; la división de distribución directa de producto terminado de Finca Brito.
+          </p>
+
+       </div>
+
+       <div class="about-stagger opacity-0 translate-y-4 flex justify-center items-center gap-2 mt-16 mb-8 relative z-10">
+          <span class="w-1.5 h-1.5 rounded-full bg-[#6F8B6D] opacity-40"></span>
+          <span class="w-12 h-[1px] bg-[#6F8B6D] opacity-40"></span>
+          <span class="w-1.5 h-1.5 rounded-full bg-[#6F8B6D] opacity-40"></span>
+       </div>
+
     </div>
   </div>
 }

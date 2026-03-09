@@ -31,6 +31,7 @@ export class Menu implements OnInit, AfterViewInit, OnDestroy {
   @ViewChild('sidebarElement') sidebarElement!: ElementRef;
   @ViewChild('sidebarBackdrop') sidebarBackdrop!: ElementRef;
   @ViewChild('itemModal') itemModal!: ElementRef;
+@ViewChild('aboutModal') aboutModal!: ElementRef;
 
   menuService = inject(MenuService);
   private injector = inject(Injector);
@@ -45,6 +46,7 @@ export class Menu implements OnInit, AfterViewInit, OnDestroy {
   isSidebarOpen = signal(false);
   searchQuery = signal<string>('');
   selectedItem = signal<any>(null);
+  isAboutOpen = signal(false);
 
   filteredCategories = computed(() => {
     const query = this.searchQuery().toLowerCase().trim();
@@ -321,7 +323,50 @@ export class Menu implements OnInit, AfterViewInit, OnDestroy {
       this.activeCategory.set(parsed[0].name);
     }
   }
+openAbout() {
+    // If the sidebar is open, close it first so they don't overlap
+    if (this.isSidebarOpen()) {
+      this.toggleSidebar();
+    }
 
+    this.isAboutOpen.set(true);
+
+    // Give Angular 50ms to render the HTML before animating
+    setTimeout(() => {
+      const modal = this.aboutModal?.nativeElement;
+      if (!modal) return;
+
+      gsap.to(modal, { opacity: 1, scale: 1, y: 0, duration: 0.5, ease: 'power3.out' });
+      gsap.to('.about-stagger', { 
+        y: 0, 
+        opacity: 1, 
+        duration: 0.6, 
+        stagger: 0.08, 
+        delay: 0.1, 
+        ease: 'power3.out' 
+      });
+    }, 50);
+  }
+
+  // 3. Add the function to close the About modal
+  closeAbout() {
+    const modal = this.aboutModal?.nativeElement;
+    if (!modal) {
+      this.isAboutOpen.set(false);
+      return;
+    }
+
+    gsap.to(modal, {
+      opacity: 0, 
+      scale: 0.95, 
+      y: 15, 
+      duration: 0.35, 
+      ease: 'power3.in',
+      onComplete: () => {
+        this.isAboutOpen.set(false);
+      }
+    });
+  }
   getPrice(item: any): number | string {
     if (item.price) return item.price;
     if (item.prices) return Object.values(item.prices)[0] as string;
