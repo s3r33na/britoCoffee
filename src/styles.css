@@ -1,1 +1,26 @@
 /* You can add global styles to this file, and also import other style files */
+@import 'tailwindcss';
+:root {
+  --bg-dark: #1A1614;      /* Black/Espresso */
+  --bg-card: #26211E;      /* Lighter Brown-Black */
+  --accent-green: #2D3A27; /* Dark Green */
+  --accent-gold: #C6A664;  /* Prices & Icons */
+  --text-main: #F5F1E9;    /* Off-white for readability */
+  --text-muted: #A39E93;   /* Secondary info */
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: 'Playfair Display', serif;
+}
+
+.menu-item-price {
+  color: var(--accent-gold);
+  font-weight: bold;
+}
+
+.category-header {
+  border-bottom: 2px solid var(--accent-green);
+  padding-bottom: 10px;
+}
