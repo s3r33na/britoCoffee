@@ -1,0 +1,119 @@
+{
+  "menu": {
+    "drinks": {
+      "hot_drinks": [
+        { "item": "Americano", "prices": { "12oz": 20, "16oz": 25 } },
+        { "item": "Latte", "prices": { "12oz": 25, "16oz": 30 } },
+        { "item": "Capuccino", "prices": { "12oz": 25, "16oz": 30 } },
+        { "item": "Hot chocolate", "prices": { "12oz": 25, "16oz": 30 } },
+        { "item": "Chai (Original, vainilla)", "prices": { "12oz": 40, "16oz": 45 } },
+        { "item": "Taro", "prices": { "12oz": 40, "16oz": 45 } },
+        { "item": "Matcha", "prices": { "12oz": 40, "16oz": 45 } },
+        { "item": "Espresso", "price": 20, "note": "Doble por Q5.00+" },
+        { "item": "Cortado", "price": 25 },
+        { "item": "Macchiato", "price": 25 },
+        { "item": "Tea", "price": 15 }
+      ],
+      "frappes": [
+        { "item": "Original", "prices": { "12oz": 30, "16oz": 35 } },
+        { "item": "Amaretto", "prices": { "12oz": 30, "16oz": 35 } },
+        { "item": "Hazelnut", "prices": { "12oz": 30, "16oz": 35 } },
+        { "item": "Vainilla", "prices": { "12oz": 30, "16oz": 35 } },
+        { "item": "Vainilla Sugar Free", "prices": { "12oz": 30, "16oz": 35 } },
+        { "item": "Caramel", "prices": { "12oz": 30, "16oz": 35 } },
+        { "item": "Chocolate", "prices": { "12oz": 30, "16oz": 35 } },
+        { "item": "White Chocolate", "prices": { "12oz": 30, "16oz": 35 } },
+        { "item": "Kiwi", "prices": { "12oz": 35, "16oz": 40 } },
+        { "item": "Pistacho", "prices": { "12oz": 35, "16oz": 40 } },
+        { "item": "Chocomenta", "prices": { "12oz": 35, "16oz": 40 } },
+        { "item": "Oreo", "prices": { "12oz": 35, "16oz": 40 } },
+        { "item": "Taro", "prices": { "12oz": 40, "16oz": 45 } },
+        { "item": "Matcha", "prices": { "12oz": 40, "16oz": 45 } },
+        { "item": "Chai (Original, vainilla)", "prices": { "12oz": 40, "16oz": 45 } },
+        { "item": "Salted Caramel", "prices": { "12oz": 40, "16oz": 45 } }
+      ],
+      "fresh_drinks": [
+        { "item": "Iced Coffee", "prices": { "12oz": 20, "16oz": 25 } },
+        { "item": "Iced Latte", "prices": { "12oz": 25, "16oz": 30 } },
+        { "item": "Iced Cappuccino", "prices": { "12oz": 25, "16oz": 30 } },
+        { "item": "Iced Moccha", "prices": { "12oz": 35, "16oz": 30 } },
+        { "item": "Iced Caramel Macchiato", "prices": { "12oz": 35, "16oz": 45 } },
+        { "item": "Iced Tea", "prices": { "16oz": 25 } }
+      ],
+      "smoothies": [
+        { "item": "Fresa", "prices": { "12oz": 30, "16oz": 35 } },
+        { "item": "Mango", "prices": { "12oz": 30, "16oz": 35 } },
+        { "item": "Manzana Verde", "prices": { "12oz": 30, "16oz": 35 } },
+        { "item": "Piña Colada", "prices": { "12oz": 30, "16oz": 35 } }
+      ],
+      "specials": [
+        { "item": "Affogato", "price": 35 },
+        { "item": "Cold Brew", "prices": { "12oz": 35, "16oz": 35 } },
+        { "item": "Cafecito Cubano", "price": 35 },
+        { "item": "Carajillo 43 (zacapa Q10+)", "price": 45 },
+        { "item": "Espresso Tonic", "price": 35 },
+        { "item": "Espresso Zacapa", "price": 55 },
+        { "item": "Orange Cofee", "price": 35 },
+        { "item": "Frozen Limonada", "prices": { "12oz": 30, "16oz": 35 } },
+        { "item": "Frozen Naranjada", "prices": { "12oz": 30, "16oz": 35 } },
+        { "item": "Soda Italiana", "price": 25 }
+      ],
+   "metodos": [
+        { "item": "V60", "price": 35, "description": "El método tradicional de la cafetera V60 consiste en un cono de cerámica o cristal y un filtro en el cual colocamos el café molido y posteriormente, el agua caliente. De este modo, el agua se va infusionando con el café y da lugar a nuestra bebida favorita. El V60 permite una extracción suave que resalta las características únicas de los granos de café, revelando matices y sabores." },
+        { "item": "French Press", "price": 35, "description": "Una jarra cilíndrica con un pistón que presiona sobre agua caliente y polvo de café: entre todas las preparaciones, esta es la más sencilla. El secreto es el punto justo de molido: el ideal es un café molido medio, consistente y uniforme." },
+        { "item": "Dripper Orea V4", "price": 35, "description": "Dripper Brewer OREA V4 es la cafetera modular de vertido más innovadora del mercado, es un gotero de percolación vestido de fondo plano utilizado por el campeón de 2024, Martin Wölfl, quien ganó con el Orea V4, la Orea V4 es todo un sistema que incluye 4 métodos de filtrado diferentes y una promesa de durabilidad." },
+        { "item": "Sifón Japonés", "price": 35, "description": "El sifón japonés, conocido también como vacuum pot o cafetera de vacío, es un método de extracción de café que inicia en el siglo XIX. Su diseño ha evolucionado, pero los principios básicos se mantienen: es una combinación de presión y vacío. El sifón permite experimentar aromas y sabores únicos, a pesar de su delicadeza, la calidad de café es excelente." },
+        { "item": "AeroPress", "price": 35, "description": "La cafetera Aeropress es como una jeringa gigante, en el interior de la cual se mezclan café y agua caliente y el café se extrae por la presión de un émbolo. Al jugar con las diferentes variedades, puedes obtener distintos sabores, aromas y sensaciones en boca con tu café preparado con el AeroPress. Puedes enfatizar su cuerpo y sus notas a chocolate, o resaltar su brillante acidez y sus notas frutales." },
+        { "item": "Moccha Italiana", "price": 35, "description": "La cafetera mocha fue inventada por Alfonso Bialetti en 1933, elabora el café haciendo pasar agua hervida presurizada por vapor, a través de café molido, el sonido distintivo de la cafetera italiana, un suave gorgoteo cuando el café está listo, es música para los oídos de los amantes del café. El resultado es una taza con una crema suave y un sabor fuerte, muy del gusto del público italiano." }
+      ]
+    },
+    "food": {
+      "morning_bites": {
+        "note": "Todos los menús de desayuno incluyen café americano y jugo de naranja de 8 oz",
+        "items": [
+          { "item": "CHAPIN", "price": 35, "description": "Huevos al gusto, frijoles volteados, platanos fritos, queso fresco, pan, salsa ranchera." },
+          { "item": "RANCHERO", "price": 40, "description": "Huevos al gusto, jamón, tocino, chorizo o longaniza 1 opción a elegir, frijoles volteados, platanos fritos, queso fresco, pan o tortilla (puedes cambiar tu huevo por omelette)." },
+          { "item": "FINKERO", "price": 95, "description": "Huevos al gusto, 4oz de culotte, chorizo uruguayo, frijoles volteados, guacamole, salsa ranchera, platanos fritos, queso fresco, pan o tortilla." },
+          { "item": "PANINI JAMÓN Y QUESO", "price": 35, "description": "Pan ciabata, queso mozarella, queso americano, jamón de pavo, huevo revuelto." },
+          { "item": "PANINI HUEVO Y TOCINO", "price": 35, "description": "Pan ciabata, queso mozarella, queso americano, tocino, huevo." },
+          { "item": "PANINI HUEVO Y FRIJOLES", "price": 35, "description": "Pan ciabata, queso mozarella, frijoles, huevo." },
+          { "item": "A.M. BURGER", "price": 35, "description": "Torta de salchicha, queso americano, huevo, aderezo, hash brown." }
+        ]
+      },
+      "meals": [
+        { "item": "CHAPIN EJECUTIVO", "price": 55, "description": "Res, pollo o cerdo, frijoles volteados, arroz, camote frito o papas fritas, ensalada de la casa (3 opciones a escoger)." },
+        { "item": "PREMIUM", "price": 75, "description": "Culotte premium o pollo a la plancha, chimichurri, cebollín, chirmol, arroz, aguacate y frijol volteado." },
+        { "item": "ENSALADA CESAR", "price": 45, "description": "Pollo a la plancha, lechuga romana, aderezo cesar, crutones y queso parmesano." },
+        { "item": "ENSALADA ORIENTAL", "price": 45, "description": "Pollo a la plancha, lechuga romana, aderezo alioli de sesamo, elotitos, ajonjolí y queso parmesano." },
+        { "item": "PHILLY CHEESESTEAK", "price": 50, "description": "4 oz de carne en tiras, queso mozarella, cebolla caramelizada y aderezo de la casa." },
+        { "item": "PANINI CLUB POLLO", "price": 40, "description": "Queso suizo, pechuga de pollo, aguacate, lechuga romana, tomate, cebolla y mayonesa." }
+      ],
+      "hamburguer": [
+        { "item": "CLÁSICA", "price": 50, "description": "Torta de res 1/4 de lb, queso americano, lechuga, tomate, cebolla y aderezos acompañada de papas fritas." },
+        { "item": "BARBACOA", "price": 60, "description": "Torta de res 1/4 de lb, queso suizo, lechuga, cebolla caramelizada, tocino, mayonesa, barbacoa acompañado de papas fritas." },
+        { "item": "ANGUS STEAK BURGUER", "price": 75, "description": "Steak burguer elaborada con carne fresca 100% angus, queso suizo, pepinillos, tocino, lechuga, tomate, cebolla y salsa especial, acompañada de papas fritas." }
+      ],
+      "hot_dogs": [
+        { "item": "AMERICAN DOG", "price": 50, "description": "Salchicha Franks 1/4 lb, ketchup, mostaza, acompañado con papas fritas." },
+        { "item": "CHAPIN", "price": 40, "description": "Salsa de aguacate, chorizo, longaniza o salchicha, repollo cebolla y salsas (incluye 2 hot dogs, soda y café americano de 8oz)." }
+      ],
+      "snacks": [
+        { "item": "PAPAS A LA MEXICANA", "price": 30, "description": "Papas con queso cheddar, aguacate en cubos, pico de gallo con jalapeño y crema agria." },
+        { "item": "PAPAS CHILLI", "price": 35, "description": "Papas con queso cheddar y chili beans con carne." },
+        { "item": "QUESADILLA JAMÓN Y QUESO", "price": 40, "description": "Queso mozarella y jamón de pavo envuelto en una suave tortilla de harina." },
+        { "item": "QUESADILLA NAPOLITANA", "price": 40, "description": "Salsa especial, pesto, queso mozarella, albahaca y tomate envuelto en una suave tortilla de harina." },
+        { "item": "QUESADILLA TRIPLE QUESO", "price": 40, "description": "Queso cheddar, queso mozarella y queso parmesano envuelto en una suave tortilla de harina." },
+        { "item": "CROISSANT DOBLE DE JAMÓN Y QUESO", "price": 40, "description": "Queso americano con queso mozarella y jamón de pavo (agrega huevo por Q.5+)." },
+        { "item": "CROISSANT DOBLE TRIPLE QUESO", "price": 40, "description": "Queso americano, queso mozarella y queso parmesano gratinado sobre un fresco croissant recien horneado." }
+      ],
+      "delights": [
+        { "item": "PASTEL TRES LECHES", "price": 35, "description": "Original pastel de tres leches elaborado artesanalmente." },
+        { "item": "CHESSECAKE", "price": 35, "description": "Bañado en una salsa a tu elección (fresa, caramelo, white Chocolate)." },
+        { "item": "PASTEL DE ZANAHORIA", "price": 35 },
+        { "item": "POUND CAKE DE AMAPOLA Ó BANANO", "price": 15 },
+        { "item": "MOUSSE CARACOLILLO", "price": 30 },
+        { "item": "CREPAS", "price": 40, "description": "Banano nutella, fresa nutella ó combinada (agrega crema batida por Q.5+)" }
+      ]
+    }
+  }
+}
